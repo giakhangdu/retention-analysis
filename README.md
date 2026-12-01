@@ -1,4 +1,4 @@
-# retention-analysis# MavenFlix — Subscription Churn & Customer Retention Analysis
+# MavenFlix — Subscription Churn & Customer Retention Analysis
 
 **Tools:** SQL Server · Python · pandas · seaborn · Excel · Power BI  
 **Reporting period:** September 2022 – August 2023
